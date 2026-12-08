@@ -9,8 +9,8 @@ Construyendo **Cubus** · Próxima ruta: simulación y controladores.
 
 <br />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/TU_LINKEDIN)
-[![Correo](https://img.shields.io/badge/Correo-18181B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tu-correo@ejemplo.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=white)]([https://linkedin.com/in/TU_LINKEDIN](https://www.linkedin.com/in/antony-stiven-cristancho-bernal-9b4b2b2b4/)
+[![Correo](https://img.shields.io/badge/Correo-18181B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:antonycris100@gmail.com)
 [![Cubus](https://img.shields.io/badge/Cubus-27272A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TU_ORG_CUBUS)
 
 </div>
