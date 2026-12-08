@@ -44,6 +44,6 @@ Construyendo **Cubus** · Próxima ruta: simulación y controladores.
 ### Actividad y Avances
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&bg_color=0d1117&border_color=30363d&title_color=f0f6fc&text_color=8b949e&icon_color=c9d1d9" alt="Estadísticas de GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&bg_color=0d1117&border_color=30363d&title_color=f0f6fc&text_color=8b949e" alt="Lenguajes más usados" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=CUBUS_1&show_icons=true&bg_color=0d1117&border_color=30363d&title_color=f0f6fc&text_color=8b949e&icon_color=c9d1d9" alt="Estadísticas de GitHub" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=antonycristancho&layout=compact&bg_color=0d1117&border_color=30363d&title_color=f0f6fc&text_color=8b949e" alt="Lenguajes más usados" />
 </div>
